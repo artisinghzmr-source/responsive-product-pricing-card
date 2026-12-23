@@ -1,0 +1,147 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f4ff;
+    color: #222;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 36px;
+    color: #25255c;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #777;
+    font-size: 16px;
+}
+
+.pricing-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 35px 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+    position: relative;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h2 {
+    color: #292963;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 32px;
+    color: #625bdb;
+    margin-bottom: 12px;
+}
+
+.card h3 span {
+    font-size: 14px;
+    color: #888;
+}
+
+.card p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.card ul {
+    list-style: none;
+    text-align: left;
+    line-height: 2.5;
+    margin-bottom: 25px;
+}
+
+.card ul li {
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.card button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    background: #625bdb;
+    color: white;
+    font-size: 15px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #4039aa;
+}
+
+.popular {
+    border: 2px solid #625bdb;
+    transform: scale(1.05);
+}
+
+.popular:hover {
+    transform: scale(1.08);
+}
+
+.badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #625bdb;
+    color: white;
+    padding: 7px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+@media (max-width: 768px) {
+    .pricing-container {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .popular {
+        transform: none;
+    }
+
+    .popular:hover {
+        transform: translateY(-5px);
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
